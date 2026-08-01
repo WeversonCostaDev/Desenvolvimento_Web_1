@@ -1,0 +1,41 @@
+
+
+.linha{
+  background-color:darkolivegreen;
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.container{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 200px;
+}
+.logo{
+  width: 200px;
+  padding: 10px 100px;
+}
+
+
+
+nav a{
+  color: white;
+  text-decoration: none;
+  align-items: center;
+}
+
+nav a:hover {
+  background-color:thistle;
+  border-radius: 5px;
+  
+}
+
+nav a:visited{
+  color:saddlebrown
+}
+
+body{
+  background-color: antiquewhite;
+}
