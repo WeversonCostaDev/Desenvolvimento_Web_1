@@ -4,8 +4,14 @@ div{
 
 #faixa-superior{
   display:flex;
+  justify-content: space-between;
   border-bottom: 1px solid darkgoldenrod; 
   background-color: darkolivegreen;
+  padding: 15px 250px;
+}
+
+#faixa-meio{
+  display: flex;
 }
 
 #faixa-inferior{
@@ -13,13 +19,8 @@ div{
   background-color: darkolivegreen;
 }
 
-#ifce{
-  width: 50%;
-  text-align: center;
-}
-.menu-falso{
-  width: 50%;
-  display: flex;
+.icon{
+  font-size: 20px;
 }
 
 .menu{
@@ -28,6 +29,8 @@ div{
 }
 
 .menu a{
+  display: flex;
+  align-items: center;
   color: aliceblue;
   text-decoration: none;
 }
@@ -36,11 +39,18 @@ div{
   background-color: aliceblue;
   color: darkolivegreen;
   transform: scale(1.2);
+  border-radius: 5px;
+}
+
+.menu i{
+  margin-right: 3px;
 }
 
 #logo{
   width: 200px;
   height: auto;
+  position: relative;
+  left: 200px;
 }
 
 .meu-link{
@@ -50,4 +60,5 @@ div{
 
 body{
   background-color: antiquewhite;
+  margin: 0;
 }
