@@ -9,43 +9,31 @@
   document.querySelector('#app').innerHTML = `
   <section >
     <header>
-      <div class="linha container">
-        <div>Campus aracati</div>
-        <nav>
 
-            <a href="#">
-              <i class="fa-solid fa-headphones"></i>
-              Ouvidoria
-            </a>
-          
-            <a href="#">
-              <i class="fa-solid fa-circle-info"></i>
-              Transparência
-            </a>
-          
-            <a href="#">
-              <i class="fa-regular fa-face-smile"></i>
-              Acessibilidade
-            </a>
-          
-            <a href="#">
-              <i class="fa-solid fa-magnifying-glass"></i>
-              Pesquisa
-            </a>
-           
-          <i class="fa-brands fa-square-facebook"></i>
-          <i class="fa-brands fa-square-instagram"></i>
-          <i class="fa-regular fa-envelope"></i>
+      <div id= "faixa-superior">
+        <div id= "ifce">
+          <a href= "https://portal.ifce.edu.br/campus/aracati/">Instituto Federal de Educação, Ciência e Tecnologia do Ceará</a>
+        </div>
+        <div class= "menu-falso">
+          <nav class="menu">
+            <a href="#ouvidoria"><i class="fa-solid fa-headset"></i>Ouvidoria</a>
+            <a href="#transparencia"><i class="fa-solid fa-circle-info"></i>Transparência</a>
+            <a href="#Acessibilidade"><i class="fa-solid fa-face-smile"></i>Acessibilidade</a>
+            <a href="#pesquisar"><i class="fa-solid fa-magnifying-glass"></i>Pesquisar</a>
 
-        </nav>
+            <a href="#facebook"><i class="fa-brands fa-square-facebook"></i></a>
+            <a href="#instagram"><i class="fa-brands fa-square-instagram"></i></i></a>
+            <a href="#email"><i class="fa-solid fa-envelope"></i></i></a>
+          </nav>
+        </div>
       </div>
-
       <div>
-        <img class=logo src="${ifce}" alt= "Logo do IFCE">
+        <img id="logo" src="${ifce}">
+      </div>
+      <div id="faixa-inferior">
+        conteudo
       </div>
 
-      <div class=linha> conteudo
-      </div>
     </header>
   </section>
   `
