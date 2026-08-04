@@ -27,7 +27,7 @@ div{
 
 .menu{
   display: flex;
-  gap: 20px;
+  gap: 10px;
 }
 
 .menu a{
@@ -50,7 +50,7 @@ div{
 .menu a:hover{
   background-color: aliceblue;
   color: darkolivegreen;
-  transform: scale(1.2);
+  transform: scale(1.15);
   border-radius: 5px;
 }
 
@@ -73,7 +73,7 @@ div{
 
 .imagem{
   width: 400px;
-  height: auto;
+  height: 300px;
   border:10px solid white;
 }
 
@@ -84,7 +84,6 @@ div{
   width: 600px;
   padding: 15px;
   align-items: center;
-  margin-left: 10px;
 }
 
 .detalhes-galeria{
@@ -105,4 +104,15 @@ div{
 body{
   background-color: antiquewhite;
   margin: 0;
+}
+
+#about-corpo{
+  display: flex;
+  justify-content: center;
+}
+#about-pagina{
+  background-color:burlywood;
+  width: 80%;
+  display: flex;
+  justify-content: center;
 }
