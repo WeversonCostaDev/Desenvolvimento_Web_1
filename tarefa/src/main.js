@@ -19,7 +19,7 @@
       <header>
         <div id= "faixa-superior">
           <nav >
-            <a class= "link-unico" href= "https://portal.ifce.edu.br/campus/aracati/">Instituto Federal de Educação, Ciência e Tecnologia do Ceará</a>
+            <a class= "link-unico estilo-texto" href= "https://portal.ifce.edu.br/campus/aracati/">Instituto Federal de Educação, Ciência e Tecnologia do Ceará</a>
           </nav>
             <nav class="menu">
               <a href="#ouvidoria"><i class="fa-solid fa-headset"></i>Ouvidoria</a>
@@ -39,13 +39,13 @@
           <nav class= "menu">
             <a href="index.html">Página inicial</a>
             <a href="about.html">Sobre o site</a>
-            <a href="contato.html">Página de contato</a>
+            <a href="contact.html">Página de contato</a>
           </nav>
         </div>
       </header>
 
       <main>
-        <section>
+        <section class= "conteudo-main">
           <div class=galeria>
             <img class="imagem" src= "${rioJaguaribe}">
             <details class= "detalhes-galeria">
@@ -157,6 +157,24 @@
                   <iframe class="inframe-galeria" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3977.377469625514!2d-37.71002096511227!3d-4.5258382!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7b84b3bdd6b453d%3A0x7a27d98d8f3237ee!2sEstrela%20de%20Canoa%20Quebrada%20nas%20Dunas!5e0!3m2!1spt-BR!2sbr!4v1785854169457!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
               </details>
           </div>
+
+          <div class="videos"> 
+            <iframe class="video" width="560" height="315" src="https://www.youtube.com/embed/5UYcWR0bD3c?si=mBHSmYci5_dr4cdA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+            <iframe class="video" width="560" height="315" src="https://www.youtube.com/embed/DenFOkDn1Hk?si=pGjCG_coKsYPWyqC" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            
+            <iframe class="video" width="560" height="315" src="https://www.youtube.com/embed/BHT18Htm7n4?si=VskZEZ_ddO4yrQXz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            
+            <iframe class="video" width="560" height="315" src="https://www.youtube.com/embed/CCat4Gr1GmE?si=XPd6kT6FubqsIXpb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            
+            <h2 class="estilo-texto">Baixe aqui nosso PDF sobre turismo</h2>
+            <div class=card>
+              <a class="link-unico estilo-texto-2" href='./assets/turismo.pdf' download="turismo">
+                Baixar pdf
+              </a>
+            </div>
+          </div>
+
         </section>
       </main>
 

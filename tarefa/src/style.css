@@ -1,6 +1,6 @@
-div{
-  border: 2px solid red;
-}
+
+
+
 
 #faixa-superior{
   display:flex;
@@ -40,9 +40,9 @@ div{
 .link-unico{
   display: flex;
   align-items: center;
-  color: aliceblue;
   text-decoration: none;
 }
+
 .link-unico:hover{
   text-decoration: underline;
 }
@@ -81,9 +81,23 @@ div{
   background-image: url('./assets/Melamine-wood-005.png');
   display: flex;
   flex-direction: column;
-  width: 600px;
+  width: 30%;
   padding: 15px;
   align-items: center;
+}
+
+.videos{
+  background-image: url('./assets/Melamine-wood-005.png');
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 50%;
+  padding: 15px;
+}
+
+.video {
+  border: 10px solid white;
+  margin-bottom: 10px;
 }
 
 .detalhes-galeria{
@@ -101,18 +115,73 @@ div{
   height: 300;
 }
 
+.conteudo-main{
+  display: flex;
+  justify-content: space-between;
+}
+
 body{
   background-color: antiquewhite;
   margin: 0;
 }
 
-#about-corpo{
+.corpo{
   display: flex;
   justify-content: center;
 }
 #about-pagina{
-  background-color:burlywood;
+  display: flex;
+  margin-top: 10px;
   width: 80%;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 10px;
+}
+
+#about-pagina img{
+  width: 100%;
+  height: auto;
+  border: 10px solid white;
+}
+#contact-pagina{
+  margin-top: 10px;
+  display: inline-block;;
+}
+
+#contact-background{
+  background-image: url('./assets/Melamine-wood-003.png');;
+  min-height: 100vh;
+}
+
+.estilo-texto{
+  color: white;
+}
+.estilo-texto-2{
+  color: darkolivegreen;
+}
+
+.texto{
+  max-width: 700px;
+}
+.centraliza-texto{
+  text-align: center;
+}
+.centraliza-conteudo{
   display: flex;
   justify-content: center;
+}
+
+#about-background{
+  background-image: url(./assets/05-Cork.png);
+}
+
+.card{
+  background-color: antiquewhite;
+  border-radius: 10px;
+  box-shadow: 5px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  border: 10px solid white;
+  padding: 10px;
+  display: inline-block;
 }
