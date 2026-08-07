@@ -1,3 +1,7 @@
+Como executar o projeto
+1 - ao baixar o projeto, execute no terminal o comando npm install
+2 - e para executar o projeto use o comando npm run dev
+
 Checklist
 
 1 - Estrutura semântica -> arquivo main.js
