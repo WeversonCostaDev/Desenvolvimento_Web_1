@@ -105,6 +105,15 @@
         </section>
     </main>
 
-  `
+    <footer id="rodape">
+        <p class="estilo-texto">© 2026 - Desenvolvido por Weverson Costa</p>
+        <p class="estilo-texto">Ciência da Computação - IFCE Campus Aracati</p>
+        
+        <nav>
+          <a href="#email">Contato</a>
+          <a href="#instagram">Instagram</a>
+          <a href="#github">GitHub</a>
+        </nav>
+      </footer>
 
-  setupCounter(document.querySelector('#counter'))
+  `

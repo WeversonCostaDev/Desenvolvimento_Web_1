@@ -178,10 +178,36 @@ body{
 .card{
   background-color: antiquewhite;
   border-radius: 10px;
-  box-shadow: 5px;
   margin-top: 5px;
   margin-bottom: 5px;
   border: 10px solid white;
   padding: 10px;
   display: inline-block;
+}
+
+#rodape nav{
+  display: flex;
+  justify-content:center;
+  gap: 10px;
+}
+
+#rodape nav a{
+  color: aliceblue;
+  text-decoration: none;
+}
+#rodape nav a:hover{
+  background-color: aliceblue;
+  color: darkolivegreen;
+  transform: scale(1.05);
+  border-radius: 5px;
+}
+
+#rodape{
+  display:flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: darkolivegreen;
+  margin-top: 10px;
+  padding: 10px;
+  gap: 20px;
 }
